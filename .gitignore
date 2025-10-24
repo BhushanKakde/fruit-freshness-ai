@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environment
+backend/venv/
+frontend/node_modules/
+
+# Model files (large files)
+backend/model/
+*.h5
+*.hdf5
+
+# Data
+backend/data/
+*.zip
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
